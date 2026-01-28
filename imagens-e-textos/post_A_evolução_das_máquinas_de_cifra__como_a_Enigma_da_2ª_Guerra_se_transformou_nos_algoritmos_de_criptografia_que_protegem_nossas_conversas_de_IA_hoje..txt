@@ -1,0 +1,22 @@
+**🛡️ Da “Enigma” ao segredo digital das conversas com IA — a estrada da criptografia**
+
+Quando a Enigma virou nota de serviço, os alemães acreditavam ter um escudo invencível. Mas, graças à perspicácia de matemáticos como Alan Turing, a máquina se transformou em um prato cheio de vulnerabilidades. 🚀
+
+✨ **Os primeiros passos**  
+- **Máquinas de cinta deslizante** (e.g., Lorenz, Enigma) introduziram rotinas de substituição automática.  
+- Paradoxalmente, a própria complexidade desses sistemas abriu a porta para a arte de quebrar códigos, acelerando o desenvolvimento de teorias de atacantes e defensores.  
+
+📈 **Do legado analógico ao digital**  
+- A década de 1970 trouxe o **DES** (Data Encryption Standard), um algoritmo de bloco que solidificou a ideia de chaves secretas sólidas em hardware.  
+- O movimento para chaves de 256 bits e o surgimento de **AES** (Advanced Encryption Standard) garantiu níveis de segurança que permanecem padrão até hoje.  
+
+🧠 **A era das IA e criptografia aplicada**  
+- As APIs de linguagem natural precisam proteger dados de entrada e saída. Assim, protocolos modernos como **TLS 1.3** + **ED25519** e **fully homomorphic encryption** (criptografia totalmente homomórfica) asseguram que as interações com modelos de IA sejam seguras desde a transmissão até o processamento.  
+- Além disso, o campo da **criptografia pós-quântica** (PQC) está em fase de adoção, garantindo que nossos sistemas estejam prontos para a próxima geração de poder computacional.  
+
+🔮 **O que isso significa para nós?**  
+- As mesmas ideias de substituição e permutação que desmantelaram códigos de guerra agora resguardam nossos e-mails, mensagens e chats com bots inteligentes.  
+- Continuar inovando em segurança não é mais opcional; é parte fundamental da confiança que os usuários depositam nas tecnologias emergentes.  
+
+**🗣️ O ponto final?**   
+Da Enigma ao algoritmo que protege as conversas que geramos hoje, a jornada mostra que transformar falha em força é, em sua essência, o que faz a criptografia se adaptar — e prosperar — pelo tempo. Deixe sua curiosidade expandir. 🚀✨
